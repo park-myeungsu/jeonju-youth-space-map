@@ -1,36 +1,25 @@
 import { useEffect, useRef } from "react";
+import { loadKakaoMap } from "../../shared/infra/loadKakaoMap";
 
-export default function KakaoMapView() {
+export default function KakaoMapView({ center }) {
   const mapRef = useRef(null);
+  const mapInstance = useRef(null);
 
   useEffect(() => {
-    const script = document.createElement("script");
-    script.src =
-      "https://dapi.kakao.com/v2/maps/sdk.js?appkey=REMOVED&autoload=false";
-    script.async = true;
+    async function initMap() {
+      await loadKakaoMap();
 
-    document.head.appendChild(script);
+      const container = mapRef.current;
+      const options = {
+        center: new window.kakao.maps.LatLng(center.lat, center.lng),
+        level: 5,
+      };
 
-    script.onload = () => {
-      window.kakao.maps.load(() => {
-        const container = mapRef.current;
-        const options = {
-          center: new window.kakao.maps.LatLng(35.8242, 127.1480),
-          level: 4,
-        };
+      mapInstance.current = new window.kakao.maps.Map(container, options);
+    }
 
-        new window.kakao.maps.Map(container, options);
-      });
-    };
-  }, []);
+    initMap();
+  }, [center]);
 
-  return (
-    <div
-      ref={mapRef}
-      style={{
-        width: "100%",
-        height: "100vh",
-      }}
-    />
-  );
+  return <div ref={mapRef} style={{ width: "100%", height: "100vh" }} />;
 }
