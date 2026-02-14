@@ -1,0 +1,59 @@
+[
+  {
+    "id": "space-001",
+    "name": "전주 청년공간 A",
+    "lat": 35.8162,
+    "lng": 127.1481,
+    "address": "전주시 완산구 어딘가 1",
+    "phone": "063-000-0000",
+    "url": "https://example.com",
+    "images": [
+      "https://picsum.photos/seed/jeonju1/800/500",
+      "https://www.jb2030.or.kr/upfile/support/20250328013532%EC%B2%AD%EB%85%84%EC%B9%B4%ED%8E%98.png",
+      "https://www.jb2030.or.kr/upfile/support/20250328013532%EC%86%8C%ED%86%B5%EA%B3%B5%EA%B0%84.jpg"
+    ],
+    "hours": {
+      "mon": [{ "start": "10:00", "end": "18:00" }],
+      "tue": [{ "start": "10:00", "end": "18:00" }],
+      "wed": [{ "start": "10:00", "end": "18:00" }],
+      "thu": [{ "start": "10:00", "end": "18:00" }],
+      "fri": [{ "start": "10:00", "end": "18:00" }],
+      "sat": [{ "closed": true }],
+      "sun": [{ "closed": true }]
+    }
+  },
+  {
+    "id": "space-002",
+    "name": "전주 청년공간 B",
+    "lat": 35.8146,
+    "lng": 127.1542,
+    "address": "전주시 덕진구 어딘가 2",
+    "images": ["https://picsum.photos/seed/jeonju2/800/500"],
+    "hours": {
+      "mon": [{ "start": "13:00", "end": "21:00" }],
+      "tue": [{ "start": "13:00", "end": "21:00" }],
+      "wed": [{ "start": "13:00", "end": "21:00" }],
+      "thu": [{ "start": "13:00", "end": "21:00" }],
+      "fri": [{ "start": "13:00", "end": "21:00" }],
+      "sat": [{ "start": "12:00", "end": "18:00" }],
+      "sun": [{ "closed": true }]
+    }
+  },
+  {
+    "id": "space-003",
+    "name": "전주 청년공간 C",
+    "lat": 35.8201,
+    "lng": 127.1469,
+    "address": "전주시 완산구 어딘가 3",
+    "images": ["https://picsum.photos/seed/jeonju3/800/500"],
+    "hours": {
+      "mon": [{ "closed": true }],
+      "tue": [{ "start": "09:00", "end": "17:00" }],
+      "wed": [{ "start": "09:00", "end": "17:00" }],
+      "thu": [{ "start": "09:00", "end": "17:00" }],
+      "fri": [{ "start": "09:00", "end": "17:00" }],
+      "sat": [{ "closed": true }],
+      "sun": [{ "closed": true }]
+    }
+  }
+]
